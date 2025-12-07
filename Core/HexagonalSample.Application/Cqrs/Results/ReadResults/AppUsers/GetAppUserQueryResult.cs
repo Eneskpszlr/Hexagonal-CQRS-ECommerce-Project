@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace HexagonalSample.Application.Cqrs.Results.ReadResults.AppUsers
+{
+    public class GetAppUserQueryResult
+    {
+        public int Id { get; set; }
+        public string UserName { get; set; }
+    }
+}
